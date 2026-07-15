@@ -34,12 +34,15 @@ export default function ToolPage() {
       <p className="mt-4 text-lg text-slate-600">
         {tool.description}
       </p>
-
       <div className="mt-12">
-        {tool.slug === "calculadora-iva" && (
-          <VatCalculator />
-        )}
-      </div>
+  {tool.slug === "calculadora-iva" ? (
+    <VatCalculator />
+  ) : (
+    <div className="rounded-2xl border bg-white p-8 shadow">
+      Próximamente esta herramienta estará disponible.
+    </div>
+  )}
+</div>
     </main>
   );
 }
